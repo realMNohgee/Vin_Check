@@ -1,4 +1,5 @@
 # Vin_Check
+![CI](https://github.com/realMNohgee/Vin_Check/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 Validate and decode US **Vehicle Identification Numbers (VINs)** — the
 17-character fingerprint stamped on every car, truck, and motorcycle sold in
